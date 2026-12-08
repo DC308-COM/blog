@@ -17,10 +17,10 @@ DEFCON Groups (DCGs) are independent, local gatherings of people interested in s
 
 ### Contact & Connect
 
-- **Website:** [https://www.dc308.com](https://www.dc308.com)
+- **Website:** [https://dc308.com](https://dc308.com)
 - **GitHub:** [https://github.com/DC308-COM](https://github.com/DC308-COM)
 - **Email:** [toor@dc308.com](mailto:toor@dc308.com)
 
 ---
 
-*Proudly Made in Nebraska. Go Big Red!* 🌽
+*Proudly Made in Nebraska. Go Big Red! 🌽 <https://xkcd.com/2347/>*
