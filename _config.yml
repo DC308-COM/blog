@@ -7,6 +7,7 @@ avatar: /images/dc308-logo.jpeg
 footer-links:
   email: toor@dc308.com
   github: DC308-COM
+  groupsio: dc308-discuss
   rss: true
 
 # Base site URL (GitHub Pages default; override with custom domain if active)

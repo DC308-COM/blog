@@ -20,6 +20,7 @@ DEFCON Groups (DCGs) are independent, local gatherings of people interested in s
 - **Website:** [https://dc308.com](https://dc308.com)
 - **GitHub:** [https://github.com/DC308-COM](https://github.com/DC308-COM)
 - **Email:** [toor@dc308.com](mailto:toor@dc308.com)
+- **Mailing list:** [groups.io/g/dc308-discuss](https://groups.io/g/dc308-discuss) (subscribe: [dc308-discuss+subscribe@groups.io](mailto:dc308-discuss+subscribe@groups.io))
 
 ---
 
